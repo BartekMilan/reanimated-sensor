@@ -1,0 +1,2 @@
+{"sessionId":"740a6b","runId":"pre-fix","hypothesisId":"A","location":"app/_layout.tsx:RouteDebugLogger","message":"initial route state","data":{"pathname":"/","segments":[],"navReady":true,"routeNames":["__root"]},"timestamp":1779965276428}
+{"sessionId":"740a6b","runId":"pre-fix","hypothesisId":"A","location":"app/_layout.tsx:RouteDebugLogger","message":"initial route state","data":{"pathname":"/gravity","segments":["(tabs)","gravity"],"navReady":true,"routeNames":["__root"]},"timestamp":1779965276560}
