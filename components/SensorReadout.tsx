@@ -8,12 +8,15 @@ type Props = {
 };
 
 export function SensorReadout({ label }: Props) {
-  const animatedProps = useAnimatedProps(() => ({ value: label.value }));
+  const animatedProps = useAnimatedProps(() => ({
+    value: label.value,
+  }));
   return (
     <AnimatedTextInput
       style={styles.text}
       animatedProps={animatedProps}
       editable={false}
+      multiline
       underlineColorAndroid="transparent"
     />
   );

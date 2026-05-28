@@ -23,14 +23,6 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="rotation"
-        options={{
-          title: 'Rotation',
-          tabBarActiveTintColor: '#FF6BF8',
-          tabBarIcon: ({ color }) => <Ionicons name="card-outline" size={24} color={color} />,
-        }}
-      />
-      <Tabs.Screen
         name="gyroscope"
         options={{
           title: 'Gyro',

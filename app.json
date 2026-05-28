@@ -12,7 +12,8 @@
       "bundleIdentifier": "com.bartekmilan.sensorlab",
       "infoPlist": {
         "CADisableMinimumFrameDurationOnPhone": true,
-        "NSMotionUsageDescription": "SensorLab uses motion sensors to drive live animations."
+        "NSMotionUsageDescription": "SensorLab uses motion sensors to drive live animations.",
+        "NSLocationWhenInUseUsageDescription": "SensorLab needs location access to read the magnetometer for the compass."
       }
     },
     "android": {
@@ -30,7 +31,13 @@
     },
     "plugins": [
       "expo-router",
-      "expo-dev-client"
+      "expo-dev-client",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "SensorLab needs location access to read the magnetometer for the compass."
+        }
+      ]
     ]
   }
 }
